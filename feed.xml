@@ -5,7 +5,21 @@
     <link>https://udn.com/news/cate/6640</link>
     <description>联合新闻网两岸新闻 RSS，优先使用网页原有摘要，无摘要时再综合正文生成内容简介。</description>
     <language>zh-TW</language>
-    <lastBuildDate>Mon, 14 Dec 2026 17:30:08 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 14 Dec 2026 21:11:19 +0000</lastBuildDate>
+    <item>
+      <title>大陸AI模型用量連33周超過美國 Token需求火熱</title>
+      <link>https://udn.com/news/story/7333/9940071</link>
+      <guid isPermaLink="true">https://udn.com/news/story/7333/9940071</guid>
+      <description>大模型API聚合平台OpenRouter數據顯示，12月7日至13日當周，從調用量排名前十來看，中國大陸大模型合計調用量已連續第33周超過美國，但領先優勢在收窄，上榜的中國大陸模型由七款減至六款，調用量也較上期下滑。</description>
+      <pubDate>Mon, 14 Dec 2026 17:42:32 +0000</pubDate>
+    </item>
+    <item>
+      <title>大陸官方估今年經濟增長4.6%</title>
+      <link>https://udn.com/news/story/7333/9940075</link>
+      <guid isPermaLink="true">https://udn.com/news/story/7333/9940075</guid>
+      <description>今年中國大陸經濟增長（GDP）預期目標定於4.5%至5%，中共中央財經委員會辦公室（中央財辦）有關負責人昨（14）日表示，綜合現有數據及機構觀點，預計今年大陸經濟增長4.6%左右。</description>
+      <pubDate>Mon, 14 Dec 2026 17:41:17 +0000</pubDate>
+    </item>
     <item>
       <title>陳吉寧落馬扯到AI 傳「政策路線牴觸中央」</title>
       <link>https://udn.com/news/story/7331/9940122</link>
@@ -28,24 +42,10 @@
       <pubDate>Mon, 14 Dec 2026 16:04:06 +0000</pubDate>
     </item>
     <item>
-      <title>不光只有代步 陸新能源車開進多元生活</title>
-      <link>https://udn.com/news/story/7331/9940010</link>
-      <guid isPermaLink="true">https://udn.com/news/story/7331/9940010</guid>
-      <description>第二十二屆長沙國際車展上，展出許多持續迭代的陸製新能源汽車，這些汽車不再只是代步工具，正轉變為戶外空間、親子座艙、創業工作室、社交載體，重塑民眾生活場景。</description>
-      <pubDate>Mon, 14 Dec 2026 16:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>「封關」近一年 海南入境旅客大增</title>
-      <link>https://udn.com/news/story/7331/9940021</link>
-      <guid isPermaLink="true">https://udn.com/news/story/7331/9940021</guid>
-      <description>海南旅遊發展研究院本月初發布的「二○二六年海南國際旅遊消費中心建設年度報告」顯示，今年一月至十一月，海南全省接待入境遊客量一八七萬人次，同比增長百分之四十五點二。</description>
-      <pubDate>Mon, 14 Dec 2026 16:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>一線放開 平潭免稅貨物範圍明年擴大</title>
-      <link>https://udn.com/news/story/7331/9940030</link>
-      <guid isPermaLink="true">https://udn.com/news/story/7331/9940030</guid>
-      <description>大陸財政部、海關總署和稅務總局十一日聯合發布通知，優化調整平潭綜合實驗區貨物進出口稅收政策，從二○二七年一月一日起，平潭主島實施貨物「一線」放開、「二線」管住的稅收政策。</description>
+      <title>上海台商心聲 「少政治、多交流」</title>
+      <link>https://udn.com/news/story/125094/9940119</link>
+      <guid isPermaLink="true">https://udn.com/news/story/125094/9940119</guid>
+      <description>台北上海雙城論壇十六日將在台北登場，上海市副市長盧山預計今日抵台，但上海市台辦主任金梅、副主任李驍東此次均未能來台，成為關注焦點。據了解，上海方面為籌備此次論壇，相關人員連續加班一個多月，處理各項行程及行政協調工作。熟悉情況人士指，台辦正副主任無法來台，確實為活動安排帶來一定挑戰。</description>
       <pubDate>Mon, 14 Dec 2026 16:00:00 +0000</pubDate>
     </item>
     <item>
@@ -56,10 +56,24 @@
       <pubDate>Mon, 14 Dec 2026 16:00:00 +0000</pubDate>
     </item>
     <item>
-      <title>上海台商心聲 「少政治、多交流」</title>
-      <link>https://udn.com/news/story/125094/9940119</link>
-      <guid isPermaLink="true">https://udn.com/news/story/125094/9940119</guid>
-      <description>台北上海雙城論壇十六日將在台北登場，上海市副市長盧山預計今日抵台，但上海市台辦主任金梅、副主任李驍東此次均未能來台，成為關注焦點。據了解，上海方面為籌備此次論壇，相關人員連續加班一個多月，處理各項行程及行政協調工作。熟悉情況人士指，台辦正副主任無法來台，確實為活動安排帶來一定挑戰。</description>
+      <title>「封關」近一年 海南入境旅客大增</title>
+      <link>https://udn.com/news/story/7331/9940021</link>
+      <guid isPermaLink="true">https://udn.com/news/story/7331/9940021</guid>
+      <description>海南旅遊發展研究院本月初發布的「二○二六年海南國際旅遊消費中心建設年度報告」顯示，今年一月至十一月，海南全省接待入境遊客量一八七萬人次，同比增長百分之四十五點二。</description>
+      <pubDate>Mon, 14 Dec 2026 16:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>不光只有代步 陸新能源車開進多元生活</title>
+      <link>https://udn.com/news/story/7331/9940010</link>
+      <guid isPermaLink="true">https://udn.com/news/story/7331/9940010</guid>
+      <description>第二十二屆長沙國際車展上，展出許多持續迭代的陸製新能源汽車，這些汽車不再只是代步工具，正轉變為戶外空間、親子座艙、創業工作室、社交載體，重塑民眾生活場景。</description>
+      <pubDate>Mon, 14 Dec 2026 16:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>一線放開 平潭免稅貨物範圍明年擴大</title>
+      <link>https://udn.com/news/story/7331/9940030</link>
+      <guid isPermaLink="true">https://udn.com/news/story/7331/9940030</guid>
+      <description>大陸財政部、海關總署和稅務總局十一日聯合發布通知，優化調整平潭綜合實驗區貨物進出口稅收政策，從二○二七年一月一日起，平潭主島實施貨物「一線」放開、「二線」管住的稅收政策。</description>
       <pubDate>Mon, 14 Dec 2026 16:00:00 +0000</pubDate>
     </item>
     <item>
@@ -68,13 +82,6 @@
       <guid isPermaLink="true">https://udn.com/news/story/7332/9940015</guid>
       <description>中國甘肅會寧今天清晨發生規模5.8地震，已造成甘肅60人、寧夏2人罹難。為何這起中強地震的破壞力如此大，甘肅地震局分析，...</description>
       <pubDate>Mon, 14 Dec 2026 15:00:15 +0000</pubDate>
-    </item>
-    <item>
-      <title>甘肅強震已釀62死 陸官方撥款救災、首批物資抵災區</title>
-      <link>https://udn.com/news/story/7331/9939936</link>
-      <guid isPermaLink="true">https://udn.com/news/story/7331/9939936</guid>
-      <description>大陸甘肅省白銀市會寧縣14日清晨發生規模5.8地震，截至14日下午5時20分，地震已造成甘肅、寧夏兩地共62人罹難。首批中央救災物資已運抵甘肅會寧災區，棉帳篷、火爐、防寒服等物資14日晚間將全部運抵。中共中央組織部及大陸國家發改委也分別撥出專項資金及安排中央預算內投資，支持抗震救災及災後重建工作。</description>
-      <pubDate>Mon, 14 Dec 2026 14:09:37 +0000</pubDate>
     </item>
     <item>
       <title>美限縮量子、半導體技術出口 大陸商務部：將採取必要措施維護權益</title>
@@ -91,32 +98,11 @@
       <pubDate>Mon, 14 Dec 2026 12:53:08 +0000</pubDate>
     </item>
     <item>
-      <title>大陸今年經濟增長率 官方估4.6%左右</title>
-      <link>https://udn.com/news/story/7333/9939853</link>
-      <guid isPermaLink="true">https://udn.com/news/story/7333/9939853</guid>
-      <description>今年中國大陸經濟增長（GDP）預期目標定於4.5%至5%，中共中央財經委員會辦公室（中央財辦）有關負責人表示，綜合現有數據及機構觀點，預計今年大陸經濟增長4.6%左右。</description>
-      <pubDate>Mon, 14 Dec 2026 12:31:45 +0000</pubDate>
-    </item>
-    <item>
-      <title>緩解房企流動性壓力 陸重啟房企公司債發行</title>
-      <link>https://udn.com/news/story/7333/9939699</link>
-      <guid isPermaLink="true">https://udn.com/news/story/7333/9939699</guid>
-      <description>融資難長期為大陸房企壓力，陸滬深北三大交易所11日同步發布「關於房地產企業發行公司債券有關事項的通知」，房企除了能借舊還新外，也能將資金投向合規住宅項目建設，業內認為將能緩解房企的資金鏈壓力。值得注意的是，在新政落地之前，近期已有不少大陸頭部房企率先啓動公司債申報與發行工作。</description>
-      <pubDate>Mon, 14 Dec 2026 11:00:04 +0000</pubDate>
-    </item>
-    <item>
       <title>雙城論壇後天登場！白議員提4建議1要求 籲交流不應只看上海</title>
       <link>https://udn.com/news/story/125094/9939566</link>
       <guid isPermaLink="true">https://udn.com/news/story/125094/9939566</guid>
       <description>台北上海雙城論壇後天將登場，而此次中央陸委會未核准上海市台辦正副主任來台，民眾黨議員陳宥丞表示，除了來台層級外，他更在意「花市民納稅錢辦的雙城論壇到底幫台北解決了什麼問題？」提出4點建議和要求，要市府為MOU訂定執行指標及時程，定期公開進度，接受市民及議會監督，城市外交也不應僅限上海。</description>
       <pubDate>Mon, 14 Dec 2026 09:36:22 +0000</pubDate>
-    </item>
-    <item>
-      <title>江西2高官接連落馬 當地政府要求幹部管好家屬</title>
-      <link>https://udn.com/news/story/7331/9939468</link>
-      <guid isPermaLink="true">https://udn.com/news/story/7331/9939468</guid>
-      <description>前江西省長葉建春和前中共江西省委常委、宣傳部長盧小青先後遭調查。江西省委常委會13日開會要求省級領導幹部帶頭嚴以律己，嚴...</description>
-      <pubDate>Mon, 14 Dec 2026 08:58:44 +0000</pubDate>
     </item>
     <item>
       <title>雙城論壇16日登場 上海台商盼兩岸少一點政治、多交流</title>
