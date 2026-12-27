@@ -5,7 +5,14 @@
     <link>https://udn.com/news/cate/6640</link>
     <description>联合新闻网两岸新闻 RSS，优先使用网页原有摘要，无摘要时再综合正文生成内容简介。</description>
     <language>zh-TW</language>
-    <lastBuildDate>Sun, 27 Dec 2026 17:51:52 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 27 Dec 2026 23:32:18 +0000</lastBuildDate>
+    <item>
+      <title>川普改口拒簽晶片管制法案！批美中最好關係毀了 CNN揭盤算 07:27</title>
+      <link>https://udn.com/news/story/6813/9965418</link>
+      <guid isPermaLink="true">https://udn.com/news/story/6813/9965418</guid>
+      <description>美國總統川普對晶片出口管制法案又改口！繼24日表態願意簽署後，27日又宣布不簽，但也不否決，將讓法案自動成為法律。他痛批這項法案對中國大陸「充滿敵意和侮辱性」，不但讓美中史上最好的關係毀於一旦，還會讓中國大幅加快發展晶片製造業的腳步。</description>
+      <pubDate>Sun, 27 Dec 2026 23:00:23 +0000</pubDate>
+    </item>
     <item>
       <title>動能壯大 陸前11月工業企業利潤增14.8%</title>
       <link>https://udn.com/news/story/7333/9965287</link>
@@ -42,10 +49,31 @@
       <pubDate>Sun, 27 Dec 2026 17:48:36 +0000</pubDate>
     </item>
     <item>
-      <title>Anthropic掃書餵AI再設限 陸群起抵制封殺</title>
-      <link>https://udn.com/news/story/7332/9965146</link>
-      <guid isPermaLink="true">https://udn.com/news/story/7332/9965146</guid>
-      <description>美國ＡＩ巨頭Anthropic為訓練其大型語言模型，在全球大舉收購實體書籍並進行「破壞性掃描」，同時對其ＡＩ模型使用設立嚴格護欄，尤其針對中國大陸用戶實施無差別訪問限制，前述舉措引發多家大陸公司宣布採取多種行動抵制Anthropic，打出「去Anthropic」第一砲。</description>
+      <title>陸科技群雄抵制Anthropic 對中國大陸用戶實施無差別訪問限制</title>
+      <link>https://udn.com/news/story/7333/9965174</link>
+      <guid isPermaLink="true">https://udn.com/news/story/7333/9965174</guid>
+      <description>美國AI科技巨頭Anthropic為訓練其大型語言模型，在全球秘密大舉收購實體書籍並進行「破壞性掃描」，同時對其AI模型使用設立嚴格護欄，尤其對中國大陸用戶實施無差別訪問限制。為此，多家大陸公司近日相繼宣布採取多種行動抵制Anthropic。</description>
+      <pubDate>Sun, 27 Dec 2026 17:38:44 +0000</pubDate>
+    </item>
+    <item>
+      <title>大陸微短劇超夯！2關鍵因素…九成業者仍賠錢</title>
+      <link>https://udn.com/news/story/7333/9965171</link>
+      <guid isPermaLink="true">https://udn.com/news/story/7333/9965171</guid>
+      <description>大陸國家廣播電視總局數據顯示，今年前十個月，大陸全國上線微短劇近55萬部，是去年全年近16倍（年增幅約1,600%），其中AI劇超過94%。但多方報告顯示逾九成製作方仍處於虧損。</description>
+      <pubDate>Sun, 27 Dec 2026 17:37:08 +0000</pubDate>
+    </item>
+    <item>
+      <title>大陸Token日均調用量 半年翻倍</title>
+      <link>https://udn.com/news/story/7333/9965172</link>
+      <guid isPermaLink="true">https://udn.com/news/story/7333/9965172</guid>
+      <description>大陸日均詞元（Token）調用量持續攀升，截至今年11月底已超過1,200兆，近半年增長一倍多。從2024年初到2026年11月，不到三年時間，大陸全國日均詞元調用量增長至原來的1,200倍。</description>
+      <pubDate>Sun, 27 Dec 2026 17:35:32 +0000</pubDate>
+    </item>
+    <item>
+      <title>連假出包…台鐵2天4度出軌 收假誤點 00:00</title>
+      <link>https://udn.com/news/story/7266/9965248</link>
+      <guid isPermaLink="true">https://udn.com/news/story/7266/9965248</guid>
+      <description>台鐵一三二次新自強號（ＥＭＵ三○○○型）前天下午行經台南柳營站時發生出軌事故，經連夜緊急搶修，昨原宣布上午九時十分恢復雙線通車，不料拖移出軌車廂又三度出軌，加上前天共四次出軌。儘管台鐵稱作業不影響南北雙向運輸，但因逢連假收假，部分列車仍有延誤逾八十分鐘的情況，不少旅客行程大亂，台鐵搶修人員也累癱。</description>
       <pubDate>Sun, 27 Dec 2026 16:00:00 +0000</pubDate>
     </item>
     <item>
@@ -53,6 +81,13 @@
       <link>https://udn.com/news/story/7331/9965151</link>
       <guid isPermaLink="true">https://udn.com/news/story/7331/9965151</guid>
       <description>即將在明年一月啟用的廈門翔安國際機場廿六日完成投運前第四次綜合演練，為正式通航做準備，且首次在演練中加入廈門—台北模擬航班，測試台灣旅客出入境通關流程。</description>
+      <pubDate>Sun, 27 Dec 2026 16:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>Anthropic掃書餵AI再設限 陸群起抵制封殺</title>
+      <link>https://udn.com/news/story/7332/9965146</link>
+      <guid isPermaLink="true">https://udn.com/news/story/7332/9965146</guid>
+      <description>美國ＡＩ巨頭Anthropic為訓練其大型語言模型，在全球大舉收購實體書籍並進行「破壞性掃描」，同時對其ＡＩ模型使用設立嚴格護欄，尤其針對中國大陸用戶實施無差別訪問限制，前述舉措引發多家大陸公司宣布採取多種行動抵制Anthropic，打出「去Anthropic」第一砲。</description>
       <pubDate>Sun, 27 Dec 2026 16:00:00 +0000</pubDate>
     </item>
     <item>
@@ -68,27 +103,6 @@
       <guid isPermaLink="true">https://udn.com/news/story/7332/9964433</guid>
       <description>上海網約車新規上路一周，出現兩樣情：一邊是計程車駕駛員為符合新規，從業資格考試場場爆滿，近7000名司機排隊考證；另一邊卻是近期因新規清退不合規網約車後，深夜出現「千餘人叫車僅35名司機響應」、甚至加價也叫不到車的市民及旅客抱怨潮，話題昨登上了微博熱搜，引來輿論質疑新規實施後的運力供需失衡問題。官媒也發出評論，稱把「偏門」關上的同時，也要把「正門」開大，同一道治理考題的兩個方面同時答好才叫好。</description>
       <pubDate>Sun, 27 Dec 2026 10:30:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>AI智能體帶動！陸全國日均Token調用量已逾1,200兆</title>
-      <link>https://udn.com/news/story/7333/9964793</link>
-      <guid isPermaLink="true">https://udn.com/news/story/7333/9964793</guid>
-      <description>大陸日均詞元（Token）調用量持續攀升，截至今年11月底已超過1,200兆，近半年增長一倍多。從2024年初到2026年11月，不到三年時間，大陸全國日均詞元調用量增長至原來的1,200倍。</description>
-      <pubDate>Sun, 27 Dec 2026 08:15:45 +0000</pubDate>
-    </item>
-    <item>
-      <title>陳茂波：香港今年經濟增長4.8% 明年要做好風險管理</title>
-      <link>https://udn.com/news/story/7333/9964773</link>
-      <guid isPermaLink="true">https://udn.com/news/story/7333/9964773</guid>
-      <description>香港財政司司長陳茂波27日通過網誌表示，香港今年前三季實質本地生產總值年增長5.1%，是5年來同期最快，全年增長預測亦上調至4.8%，香港今年經濟表現優於預期，但2027年將以底線思維做好準備，管理風險。</description>
-      <pubDate>Sun, 27 Dec 2026 07:57:58 +0000</pubDate>
-    </item>
-    <item>
-      <title>留不住人才？字節跳動費力挖來矽谷AI科學家 不到2年即離職</title>
-      <link>https://udn.com/news/story/7333/9964720</link>
-      <guid isPermaLink="true">https://udn.com/news/story/7333/9964720</guid>
-      <description>陸AI巨頭字節跳動費力挖角而來的科學家、前字節Seed基礎研究負責人、Google DeepMind前研究副總裁吳永輝傳出離職消息。外界議論紛紛，有觀點認為當前的陸企留不住AI前沿技術人才，也有觀點認為字節的底層研發優先性讓位給商戰。</description>
-      <pubDate>Sun, 27 Dec 2026 07:14:58 +0000</pubDate>
     </item>
     <item>
       <title>川習會後300次通信 流落美國80年的「子彈庫帛書」終合璧</title>
